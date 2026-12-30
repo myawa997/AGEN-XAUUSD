@@ -1,3 +1,5 @@
+
+
 AGEN-XAUUSD
 
 Modular XAUUSD Market Analysis Tools
@@ -27,9 +29,7 @@ Development Goals
 
 Project Status
 
-This project is currently under active development.
-
-More documentation and publicly available components will be added as development progresses.
+This project is currently under development. More documentation and publicly available components will be added as development progresses.
 
 License
 
